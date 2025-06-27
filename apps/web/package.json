@@ -7,7 +7,7 @@
     "auth": "workspace:*",
     "bits-ui": "0.22.0",
     "class-variance-authority": "^0.7.0",
-    "cropperjs": "^1.6.2",
+    "cropperjs": "^2.0.0",
     "database": "workspace:*",
     "date-fns": "^4.1.0",
     "js-cookie": "^3.0.5",

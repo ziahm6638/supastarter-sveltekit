@@ -9,7 +9,7 @@
     "eslint-config-custom": "workspace:*",
     "prisma": "^5.22.0",
     "tsconfig": "workspace:*",
-    "zod-prisma-types": "^3.1.8"
+    "zod-prisma-types": "^3.2.4"
   },
   "license": "MIT",
   "main": "./index.ts",

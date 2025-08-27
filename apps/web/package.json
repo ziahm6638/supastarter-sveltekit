@@ -43,7 +43,7 @@
     "just-extend": "^6.2.0",
     "mdsvex": "^0.12.3",
     "postcss": "^8.4.47",
-    "svelte": "^5.18.0",
+    "svelte": "^5.38.5",
     "svelte-check": "^4.0.5",
     "svelte-meta-tags": "^4.1.0",
     "tailwind-config": "workspace:*",

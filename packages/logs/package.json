@@ -3,7 +3,7 @@
     "consola": "^3.2.3"
   },
   "devDependencies": {
-    "@types/node": "^22.9.0",
+    "@types/node": "^24.5.1",
     "eslint": "^8.56.0",
     "eslint-config-custom": "workspace:*",
     "tsconfig": "workspace:*"
